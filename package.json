@@ -1,0 +1,1 @@
+{"description":"make.fun entry: Pets Complain — one line, one laugh. Writes the winning complaint to $MAKEFUN_OUTPUT_DIR/entry.txt.","license":"MIT","name":"pets-complain-01","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
